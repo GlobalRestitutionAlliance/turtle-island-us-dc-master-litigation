@@ -2,4 +2,5 @@ name: US_DC_MASTER_LITIGATION
 state: District of Columbia
 status: SCAFFOLD_FRAMEWORK
 generated: 2026-12-22
+release: "v1.2.0"
 vector_count: 5
